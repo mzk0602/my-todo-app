@@ -1,16 +1,30 @@
-# React + Vite
+# My Todo App
+React + Vite + Tailwind CSSを使って作成したシンプルなTodoアプリです。
+個人学習として作成しました。
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+##　概要
+- タスク一覧画面の機能
+    ・タスクを作成できる
+    ・タスク一覧が表示できる
+    ・タスクを編集できる(タイトル・ステータスの変更)
+    ・タスクをゴミ箱に移動できる
 
-Currently, two official plugins are available:
+- ゴミ箱画面の機能
+    ・ゴミ箱のタスク一覧を表示できる
+    ・ゴミ箱のタスクを復元できる
+    ・ゴミ箱のタスクを削除できる
+    ・ゴミ箱を空にできる
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Reactの基本的な状態管理(useState)を使用しています。
 
-## React Compiler
+## 使用技術
+- React
+- Vite
+- JavaScript
+- Node.js
+- Tailwind CSS
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 起動方法
+```bash
+npm install
+npm run dev
